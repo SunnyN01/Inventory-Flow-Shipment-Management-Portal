@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>CNT 4714 Spring 2024</title>
+    <style>
+        body {display: flex;justify-content: center;align-items: center;text-align: center; background-color: black;}
+        h1{font-family: Arial; font-size: 50px; color: yellow;}
+        h2{color: lime;font-family: Arial;font-size: 50px;}
+        h3{color: red;font-family: Arial;font-size: 50px;}
+        input {color:yellow; background:#665D1E; font-weight:bold; font-size: 16pt;}
+        input [type="text"] {background-color: darkgoldenrod; margin-left: 12px; font-family: Arial; font-size: 25px}
+        input [type="password"] {background-color: darkgoldenrod; margin-left: 24px;font-family: Arial; font-size: 25px}
+        input [type="submit"] {color: green; background-color: darkgoldenrod; font-family: Arial; font-size: 24px; margin-top: 24px}
+    </style>
+</head>
+<body>
+    <div>
+    <h1>Welcome to the Spring 2024 Project 4 Enterprise System</h1>
+    <h2>A Servlet/JSP-based Multi-tiered Enterprise Application Using A Tomcat Container</h2>
+    <h3>-User Authentication Page-</h3>
+    <hr>
+        <form action="authenticationpage" method="post">
+        <label for="username" style="color: yellow;  font-family: Arial; font-size: 24px">UserName</label>
+        <input type="text" id="username" name="username">
+        <br>
+        <br>
+        <label for="password" style="color: yellow; font-family: Arial; font-size: 24px">Password</label>
+        <input type="password" id="password" name="password"><br><br>
+        <input type="submit" style="color: green" value="Click to Authenticate">
+    </form>
+    <hr>
+</div>
+</body>
+</html>
